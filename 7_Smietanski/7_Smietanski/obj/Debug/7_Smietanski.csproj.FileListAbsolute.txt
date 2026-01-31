@@ -1,0 +1,8 @@
+E:\7_Smietanski\7_Smietanski\obj\Debug\7_Smietanski.csproj.AssemblyReference.cache
+E:\7_Smietanski\7_Smietanski\obj\Debug\7_Smietanski.csproj.SuggestedBindingRedirects.cache
+E:\7_Smietanski\7_Smietanski\obj\Debug\7_Smietanski.csproj.CoreCompileInputs.cache
+E:\7_Smietanski\7_Smietanski\bin\Debug\7_Smietanski.exe.config
+E:\7_Smietanski\7_Smietanski\bin\Debug\7_Smietanski.exe
+E:\7_Smietanski\7_Smietanski\bin\Debug\7_Smietanski.pdb
+E:\7_Smietanski\7_Smietanski\obj\Debug\7_Smietanski.exe
+E:\7_Smietanski\7_Smietanski\obj\Debug\7_Smietanski.pdb
